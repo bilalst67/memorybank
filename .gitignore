@@ -1,0 +1,55 @@
+# Environment & Secrets (ASLA commit etme — securityRules.md #1, #2, #14, #17)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+secrets/
+
+# Bağımlılıklar
+node_modules/
+.pnp/
+.pnp.js
+
+# Build Çıktıları
+dist/
+build/
+out/
+.next/
+.nuxt/
+.astro/
+.svelte-kit/
+.vercel/
+.output/
+
+# Yedekler & Veritabanı Dökümleri
+*.sql
+*.sqlite
+*.sqlite3
+*.db
+*.bak
+*.zip
+*.tar.gz
+*.dump
+
+# Log, Cache & Test Çıktıları
+*.log
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+coverage/
+playwright-report/
+test-results/
+.cache/
+.turbo/
+
+# İşletim Sistemi & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
