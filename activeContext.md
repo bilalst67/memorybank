@@ -29,6 +29,8 @@
 
 | Tarih | Karar / Değişiklik | Gerekçe / Etkilenen Alan |
 | :--- | :--- | :--- |
+| `2026-12-29` | `meta/astryx@astryx` ve `sickn33/agentic-awesome-skills@backend-dev-guidelines` global olarak kuruldu; envanter **35 aktif + 1 manuel = 36 skill** olarak güncellendi. | `skillsMap.md`, `AGENTS.md`, `rule.md`, `techStack.md`, `designSystem.md`, `securityRules.md` |
+| `2026-12-29` | Skill envanteri 30'dan 34'e (33 aktif + 1 manuel `pick-ui-library`) güncellendi; `copy-editing`, `seo-audit`, `ai-seo` ve `pick-ui-library` ilgili Memory Bank dosyalarına bağlandı. | `skillsMap.md`, `AGENTS.md`, `contentAndSeo.md`, `techStack.md`, `preLaunchTests.md`, `webQualityRules.md`, `README.md`, `rule.md` |
 | `YYYY-AA-GG` | `[Örn: TypeScript strict + Tailwind token yapısı seçildi]` | `[Bakım kolaylığı ve tip güvenliği]` |
 | `YYYY-AA-GG` | `[Yeni kararları en üste ekle]` | `[Gerekçe]` |
 

@@ -44,13 +44,13 @@
 - [ ] **CORS & Security Headers:** İzin dışı origin reddediliyor; CSP, HSTS, `X-Frame-Options`, `nosniff`, `Referrer-Policy` mevcut.
 - [ ] **Exposed Files & Debug:** `/.env`, `/.git`, source map'ler erişilemiyor (`403`/`404`); yanıtlarda stack trace yok.
 
-## 7. Erişilebilirlik, Responsive, SEO & Build (`impeccable`, `unslop`)
+## 7. Erişilebilirlik, Responsive, SEO & Build (`impeccable`, `unslop`, `seo-audit`)
 
 - [ ] **Klavye & Odak:** Tüm etkileşimler `Tab`/`Enter`/`Esc` ile erişilebilir; görünür focus halkası var.
 - [ ] **Kontrast & Etiketler:** `colorPalette.md` WCAG AA oranları sağlandı; görsellerde `alt`, form alanlarında `<label>` var.
 - [ ] **Responsive:** `320px – 1920px` arası yatay kaydırma veya üst üste binme yok.
 - [ ] **Production Build & Tip:** `lint`, `typecheck` ve `build` sıfır hatayla geçti.
-- [ ] **SEO & Linkler:** Benzersiz `title`/`description`, OG etiketleri, favicon, `sitemap.xml`, `robots.txt`, özel `404`, kırık link = `0`.
+- [ ] **SEO & Linkler:** Benzersiz `title`/`description`, OG etiketleri, favicon, `sitemap.xml`, `robots.txt`, özel `404`, kırık link = `0` (`seo-audit` + `ai-seo` AI/GEO kontrolü).
 
 ## 8. Test Sonuç Kayıt Tablosu
 
@@ -62,3 +62,4 @@
 | `fix-layout-shift` CLS | `[Mobil/Masaüstü CLS]` | `[YYYY-AA-GG]` | `- [ ] Geçti` | `[Örn: 0.02]` |
 | Güvenlik & Headers | `[Curl/Audit/Gitleaks]` | `[YYYY-AA-GG]` | `- [ ] Geçti` | `[-]` |
 | Build / Lighthouse | `[npm run build / LH]` | `[YYYY-AA-GG]` | `- [ ] Geçti` | `[-]` |
+| SEO & AI Hazırlık | `[seo-audit / seomator]` | `[YYYY-AA-GG]` | `- [ ] Geçti` | `[-]` |

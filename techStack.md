@@ -49,7 +49,7 @@ tests/
 - **Kaynak Bütçesi:** İlk yükleme JS `< 150 KB` (gzip hedefi), optimize görseller (`WebP/AVIF`), en fazla `2` font ailesi.
 - **Responsive & Tarayıcı Desteği:** `320px – 1920px` taşmasız; son 2 sürüm Chrome, Safari, Edge, Firefox + iOS Safari & Android Chrome.
 - **Kod Sınırı:** Tüm kaynak ve `.md` dosyaları `< 200` satır; TypeScript `any` yasağı.
-- **Paket Hijyeni:** Her yeni bağımlılık öncesi boyut ve güvenlik (`npm audit`) kontrolü.
+- **Paket Hijyeni:** Her yeni bağımlılık öncesi boyut ve güvenlik (`npm audit`) kontrolü; UI/motion/chart/state/stil kütüphanesi seçerken `pick-ui-library` *(manuel)*, `@astryxdesign` tasarım sistemi kullanılıyorsa `astryx`, Node/Express/Prisma/Zod backend yapısında `backend-dev-guidelines` rehberine bak.
 
 ## 4. Ortam Değişkenleri (`.env.example`) Envanteri
 

@@ -1,6 +1,6 @@
 # Canlı Güvenlik Kuralları (Production Security Rules)
 
-> **Bağlayıcı İlke:** Bu dosyadaki **24 kuralın tamamı** canlıya çıkış öncesi zorunludur. #1–#18 kullanıcının temel zorunlu kuralları, #19–#24 web uygulamaları için eklenen tamamlayıcı güvenlik kurallarıdır.
+> **Bağlayıcı İlke:** Bu dosyadaki **24 kuralın tamamı** canlıya çıkış öncesi zorunludur. #1–#18 kullanıcının temel zorunlu kuralları, #19–#24 web uygulamaları için eklenen tamamlayıcı güvenlik kurallarıdır. Backend API/Express/Prisma/Zod kodlamasında `backend-dev-guidelines` skill'i ile birlikte uygulanır.
 
 ## A. Temel Güvenlik Kuralları (1–18)
 

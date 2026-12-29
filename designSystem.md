@@ -65,4 +65,5 @@ Her etkileşimli bileşende (`button`, `link`, `input`, `card`) şu 5 durum tan�
 - **`animate`:** Tekil animasyon veya geçiş tasarlanırken.
 - **`choreograph`:** Hero girişi, stagger liste ve çoklu öğe geçişlerini senkronize ederken.
 - **`animation-performance`:** 60fps ve composite-only denetiminde.
+- **`astryx`:** `@astryxdesign` kullanan projelerde şablon-önce (`astryx build`/`template`/`component`) bileşen ve token akışında.
 - **`impeccable` & `unslop`:** Görsel ritim, boşluk tutarlılığı ve şablon-dışı kalite kontrolünde.

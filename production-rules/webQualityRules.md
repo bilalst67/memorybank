@@ -18,6 +18,7 @@
 - Güncel `sitemap.xml`, doğru yapılandırılmış `robots.txt` (staging/admin kapalı, canlı açık).
 - Uygun sayfalar için `JSON-LD` yapısal veri (Organization, Product, FAQ, Breadcrumb vb.).
 - Eksiksiz favicon seti (`favicon.ico`, Apple touch icon, manifest) ve kırık link = `0`.
+- **Otomatik Denetim & AI/GEO:** Canlı öncesi `seo-audit` (398 kural) ile teknik SEO/erişilebilirlik/performans taraması yapılır; `ai-seo` ile AI bot erişimi, `llms.txt` ve alıntılanabilir içerik yapısı doğrulanır.
 
 ### 31. Erişilebilirlik (WCAG 2.1 AA) & Responsive
 - Tam klavye navigasyonu (`Tab`, `Shift+Tab`, `Enter`, `Space`, `Esc`) ve görünür odak halkası (`:focus-visible`).

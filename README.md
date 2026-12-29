@@ -53,7 +53,7 @@ Mevcut durumu, son kararları ve sıradaki adımı 3-4 maddede özetle; onay ver
 ### Canlıya Çıkış (Go-Live) Kontrol Promptu
 ```text
 Projeyi canlıya almadan önce tam denetim yap:
-1. `preLaunchTests.md` içindeki tüm test katmanlarını (`webapp-testing`, `break-ui`, `fix-layout-shift`, `animation-performance`, `impeccable`) yaz/çalıştır ve kanıtlarıyla raporla.
+1. `preLaunchTests.md` içindeki tüm test katmanlarını (`webapp-testing`, `break-ui`, `fix-layout-shift`, `animation-performance`, `impeccable`, `seo-audit`) yaz/çalıştır ve kanıtlarıyla raporla.
 2. `production-rules/securityRules.md` (#1–#24), `deployRules.md` (#25–#28) ve `webQualityRules.md` (#29–#32) kurallarının tamamını kontrol et.
 3. Eksik veya başarısız her maddeyi listele; tüm kritik maddeler yeşil olmadan canlıya hazır deme.
 ```

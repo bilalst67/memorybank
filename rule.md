@@ -56,6 +56,6 @@ Bağımlılık yönü her zaman dıştan içe (`Presentation → Application →
 
 ## 7. Skill ve Canlı Kuralları Bağlantısı
 
-- **Skill Zorunluluğu:** Tasarım, renk, tipografi, animasyon, cila ve test işlerinde önce `skillsMap.md`'deki ilgili skill'in `SKILL.md` dosyasını oku.
+- **Skill Zorunluluğu:** Tasarım, renk, tipografi, kütüphane seçimi, `@astryxdesign` UI (`astryx`), backend/API/Prisma/Zod (`backend-dev-guidelines`), metin/SEO/AEO, animasyon, cila ve test işlerinde önce `skillsMap.md`'deki ilgili skill'in `SKILL.md` dosyasını oku.
 - **Canlıya Geçiş Zorunluluğu:** Production/deploy/güvenlik içeren her işte `production-rules/` altındaki 3 dosyaya (`securityRules.md`, `deployRules.md`, `webQualityRules.md`) ve `preLaunchTests.md` testlerine uy.
 - **Yeni Güvenlik/DB/Auth İşi:** Geliştirme anında bile `securityRules.md` #1–#24 kurallarını ihlal eden kod yazma.

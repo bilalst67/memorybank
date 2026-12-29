@@ -23,6 +23,7 @@
 - [ ] **JSON-LD Yapısal Veri:** `[Organization / WebSite / Product / FAQ / BreadcrumbList]` şeması eklendi.
 - [ ] **Favicon & Manifest:** `favicon.ico`, SVG ikon, Apple touch icon ve `site.webmanifest` hazır.
 - [ ] **İç Linkleme & 404:** Anlamlı anchor metinleri, kırık link = `0`, özel `404` sayfası aktif.
+- [ ] **AI/GEO Hazırlığı (`ai-seo`):** `llms.txt` değerlendirildi, AI bot erişimi açık, net/alıntılanabilir yanıt blokları eklendi.
 
 ## 3. Görsel ve Medya Kuralları
 
@@ -37,4 +38,4 @@
 - **Buton Metinleri:** Fiil + net sonuç (örn. `"Gönder"` yerine `"Teklif Talebini Gönder"`).
 - **Hata Mesajları:** Suçlayıcı değil yönlendirici (`"Geçersiz değer"` yerine `"Lütfen geçerli bir e-posta adresi girin"`).
 - **Boş Durumlar:** Ne olmadığını ve sonraki adımı tek cümlede söyle.
-- **İlgili Skiller:** UX copy, hiyerarşi ve ton tutarlılığında `impeccable` ve `unslop` ilkelerini uygula.
+- **İlgili Skiller:** Mevcut metin düzeltme ve AI-kalıbı ifade temizliğinde `copy-editing`; UX copy, hiyerarşi ve ton tutarlılığında `impeccable` ve `unslop`; teknik SEO denetiminde `seo-audit`; AI yanıtlarında görünürlükte `ai-seo` ilkelerini uygula.
